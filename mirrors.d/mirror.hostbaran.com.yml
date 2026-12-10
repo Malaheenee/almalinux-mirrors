@@ -1,0 +1,15 @@
+---
+name: mirror.hostbaran.com
+address:
+  http: http://mirror.hostbaran.com/almalinux
+  https: https://mirror.hostbaran.com/almalinux
+  rsync: rsync://mirror.hostbaran.com/almalinux
+update_frequency: 1h
+sponsor: Host Baran
+sponsor_url: https://hostbaran.com
+email: info@hostbaran.com
+geolocation:
+  country: IR
+  state_province: Isfahan
+  city: Isfahan
+...
